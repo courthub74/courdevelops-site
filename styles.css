@@ -4201,3 +4201,49 @@ textarea:focus {
   width: 100%;
   height: auto;
 }
+
+.case-study-page .manager-hours-review figure {
+  margin: 1rem 0;
+  max-width: 480px;
+}
+
+.case-study-page .manager-hours-review figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-study-page .verification-note {
+  margin-top: 1.5rem;
+  padding-left: 0.875rem;
+  border-left: 1px solid #334155;
+  color: #a6afbf;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.case-study-page .verification-note h4 {
+  margin: 0 0 0.5rem;
+  color: #cbd5e1;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.case-study-page .verification-note p {
+  margin: 0 0 0.75rem;
+  color: inherit;
+}
+
+.case-study-page .verification-note ul {
+  margin: 0;
+  padding-left: 1.125rem;
+}
+
+.case-study-page .verification-note li + li {
+  margin-top: 0.375rem;
+}
+
+.case-study-page .verification-note strong {
+  color: #d5deeb;
+  font-weight: 600;
+}

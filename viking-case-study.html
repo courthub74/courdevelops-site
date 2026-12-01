@@ -199,7 +199,11 @@
 
         <section>
           <h2 class="section-title">Verified milestones</h2>
+
           <!-- Repeat this article for each verified Portfolio draft from the Publishing Desk. -->
+          <!-- ------------------------------------------------------------------------------ -->
+          <!-- ------------------------------------------------------------------------------ -->
+          <!-- ------------------------------------------------------------------------------ -->
           <article>
             <h3>Account cooldown and recovery</h3>
             <p>
@@ -229,6 +233,92 @@
                 cooldown.
               </figcaption>
             </figure>
+          </article>
+
+          <!-- Review Manager Hours by Date -->
+          <article class="manager-hours-review">
+            <h3>Manager Hours Review by Date</h3>
+            <p>
+              The Viking Ice Arena Time Card app lets a manager review submitted
+              hours by date before copying them into payroll. In a manual test,
+              the Employees Worked view displayed all three employees’ submitted
+              start and end times for November 26, 2026. Each time range matched
+              its scheduled shift. Switching to November 30 cleared the November
+              26 entries and displayed “No employee hours recorded for this
+              date.”
+            </p>
+            <!-- Add the three screenshots and verification notes here. -->
+            <figure>
+              <img
+                src="./img/project_screenshots/viking_arena_timecard/hours-entered.png"
+                alt="Employees Worked view showing submitted start and end times for three employees"
+                loading="lazy"
+              />
+              <figcaption>
+                November 26, 2026. The manager reviews submitted hours for
+                Zamboni One, Zamboni Two, and Guard One.
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img
+                src="./img/project_screenshots/viking_arena_timecard/schedule-created.png"
+                alt="Manager schedule showing two driver shifts and one skate guard shift"
+                loading="lazy"
+              />
+              <figcaption>
+                November 26, 2026. The three scheduled shifts match the
+                submitted time ranges shown above.
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img
+                src="./img/project_screenshots/viking_arena_timecard/empty-day.png"
+                alt="Employees Worked view showing no hours recorded for November 30, 2026"
+                loading="lazy"
+              />
+              <figcaption>
+                November 30, 2026. After switching dates, the previous entries
+                clear and the view displays “No employee hours recorded for this
+                date.”
+              </figcaption>
+            </figure>
+
+            <!-- Verification -->
+            <div class="verification-note">
+              <h4>Verification</h4>
+              <p>
+                Manually tested on November 26, 2026, in [browser and version]
+                at a [width × height] CSS-pixel viewport. Tested build:
+                <a
+                  href="https://github.com/courthub74/viking-arena-time-card/commit/COMMIT_SHA"
+                >
+                  [short commit SHA] </a
+                >.
+              </p>
+
+              <ul>
+                <li>
+                  <strong>Pass · Multiple employees.</strong> November 26 showed
+                  all three employees in Employees Worked.
+                </li>
+                <li>
+                  <strong>Pass · Matching hours.</strong> The manager view
+                  showed the same start and end times the three employees
+                  submitted.
+                </li>
+                <li>
+                  <strong>Pass · Empty date.</strong> November 30 displayed “No
+                  employee hours recorded for this date.”
+                </li>
+                <li>
+                  <strong>Pass · Date switching.</strong> Switching from
+                  November 26 to November 30 cleared the previous employees and
+                  hours from the display.
+                </li>
+              </ul>
+            </div>
           </article>
         </section>
         <section>
