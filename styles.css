@@ -4247,3 +4247,7 @@ textarea:focus {
   color: #d5deeb;
   font-weight: 600;
 }
+
+.case-study-page .manager-hours-review {
+  padding-top: 1rem;
+}
