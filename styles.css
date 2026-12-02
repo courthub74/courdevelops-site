@@ -4251,3 +4251,7 @@ textarea:focus {
 .case-study-page .manager-hours-review {
   padding-top: 1rem;
 }
+
+.verification-pass {
+  color: #8bc9a3;
+}
