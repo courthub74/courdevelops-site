@@ -81,6 +81,11 @@
         font-size: 0.9rem;
         margin-top: 0.65rem;
       }
+      .case-study-page section article + article {
+        margin-top: 2.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border-soft);
+      }
     </style>
   </head>
   <body>
@@ -336,6 +341,156 @@
               </ul>
             </div>
           </article>
+
+          <!-- --------------------------------------------------------------- -->
+          <!-- --------------------------------------------------------------- -->
+          <!-- --------------------------------------------------------------- -->
+
+          <!-- Backend Validation and Automated Testing -->
+          <article class="backend-validation">
+            <h3>Backend Validation and Automated Testing</h3>
+
+            <p>
+              I introduced backend validation to prevent invalid time entries
+              from being stored. The application rejects shift durations that
+              are zero, negative, or greater than 24 hours.
+            </p>
+
+            <p>
+              I also tested PostgreSQL-based hours calculation to verify that
+              recorded start and end times produce the expected shift duration.
+            </p>
+
+            <div class="verification-note">
+              <h4>Verification</h4>
+
+              <ul>
+                <li>
+                  <strong>
+                    <span class="verification-pass">Pass</span>
+                    · Duration validation unit tests.
+                  </strong>
+                  Invalid shift durations are rejected.
+                </li>
+
+                <li>
+                  <strong>
+                    <span class="verification-pass">Pass</span>
+                    · PostgreSQL integration test.
+                  </strong>
+                  A shift from 6:30 AM to 2:30 PM returns 8.0 hours.
+                </li>
+              </ul>
+
+              <p>
+                Results documented in the December 13, 2026 workflow
+                verification milestone.
+                <a
+                  href="https://github.com/courthub74/viking-arena-time-card/tree/b898855c5a4acfa5ba3434557f654669136ffa03"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View tested source</a
+                >.
+              </p>
+            </div>
+          </article>
+
+          <!-- ----------------------------------------------------------------- -->
+          <!-- ----------------------------------------------------------------- -->
+          <!-- ----------------------------------------------------------------- -->
+
+          <!-- Cross-Browser Workflow Verification -->
+          <article class="cross-browser-verification">
+            <h3>Cross-Browser Workflow Verification</h3>
+
+            <p>
+              I expanded workflow verification across Firefox, Chrome, and
+              Safari to evaluate the consistency of the manager review interface
+              across three major browser engines.
+            </p>
+
+            <p>
+              All four workflow scenarios passed in each browser, resulting in
+              12 successful manual browser checks.
+            </p>
+
+            <figure>
+              <img
+                src="./img/project_screenshots/viking_arena_timecard/verification/test-003.png"
+                alt="Firefox verification showing populated and empty date states"
+                loading="lazy"
+                style="max-width: 100%; height: auto"
+              />
+              <figcaption>
+                December 13, 2026. Firefox baseline verification of date
+                switching without duplicate or stale records.
+              </figcaption>
+            </figure>
+
+            <figure>
+              <img
+                src="./img/project_screenshots/viking_arena_timecard/verification/test-004.png"
+                alt="Firefox verification showing consistent employee time records"
+                loading="lazy"
+                style="max-width: 100%; height: auto"
+              />
+              <figcaption>
+                December 13, 2026. Firefox baseline verification of record
+                consistency and refresh persistence.
+              </figcaption>
+            </figure>
+
+            <div class="verification-note">
+              <h4>Verification</h4>
+
+              <ul>
+                <li>
+                  <strong>
+                    <span class="verification-pass">Pass</span>
+                    · Firefox 161.0.
+                  </strong>
+                  4 of 4 workflow checks passed.
+                </li>
+
+                <li>
+                  <strong>
+                    <span class="verification-pass">Pass</span>
+                    · Chrome 156.0.8078.81.
+                  </strong>
+                  4 of 4 workflow checks passed.
+                </li>
+
+                <li>
+                  <strong>
+                    <span class="verification-pass">Pass</span>
+                    · Safari 27.2.
+                  </strong>
+                  4 of 4 workflow checks passed.
+                </li>
+              </ul>
+
+              <p>
+                <strong>Result:</strong> 12 of 12 manual browser checks passed
+                across Gecko, Blink, and WebKit.
+              </p>
+
+              <p>
+                Testing was performed locally on December 13 and December 18,
+                2026. Results were owner-executed and documented with visual
+                evidence. Independent runtime verification was not performed.
+              </p>
+
+              <p>
+                <a
+                  href="https://github.com/courthub74/viking-arena-time-card/tree/7404a18/docs/verification"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View complete verification documentation</a
+                >, including browser environments, tested commits, screenshots,
+                and testing limitations.
+              </p>
+            </div>
+          </article>
         </section>
         <section>
           <h2 class="section-title">Developer Thinking</h2>
@@ -344,6 +499,53 @@
             failed attempts. That decision gave me two acceptance checks beyond
             displaying the message: whether a second employee could still sign
             in and whether the cooled-down employee could get back in later.
+          </p>
+
+          <p>
+            I approached workflow verification by identifying the conditions
+            that could undermine a manager's confidence in recorded hours. These
+            included missing records, duplicate entries, stale interface states,
+            and inconsistent data after a page refresh.
+          </p>
+
+          <p>
+            By combining automated backend tests with manual cross-browser
+            verification, I established a documented baseline for future
+            development. Each verification milestone includes source references,
+            test outcomes, and supporting evidence to make future regression
+            testing more traceable.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="section-title">Current Project Status</h2>
+
+          <p>
+            As of December 18, 2026, Viking Ice Arena has completed documented
+            workflow verification across three major browser engines, with all
+            12 manual browser checks passing.
+          </p>
+
+          <p>
+            The project remains in development, with production security
+            configuration, account provisioning, and deployment verification
+            remaining before operational use.
+          </p>
+
+          <p>
+            <a
+              href="https://github.com/courthub74/viking-arena-time-card"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Source repository</a
+            >
+            &nbsp;·&nbsp;
+            <a
+              href="https://github.com/courthub74/viking-arena-time-card/tree/7404a18/docs/verification"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Verification documentation</a
+            >
           </p>
         </section>
       </main>
