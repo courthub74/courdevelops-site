@@ -86,6 +86,66 @@
         padding-top: 1.5rem;
         border-top: 1px solid var(--border-soft);
       }
+      .future-enhancements {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        margin-top: 32px;
+        padding-top: 32px;
+      }
+
+      .future-enhancements h2 {
+        margin: 0 0 20px;
+      }
+
+      .future-enhancements h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        margin: 0 0 16px;
+      }
+      /* Pill */
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 4px 12px;
+        border: 1px solid;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        line-height: 1.5;
+      }
+
+      .status-proposed {
+        color: #a0a6b2;
+        background-color: rgba(160, 166, 178, 0.06);
+        border-color: rgba(160, 166, 178, 0.25);
+      }
+      /* Paragraphs and Feature Lists */
+      .future-enhancements p,
+      .future-enhancements .feature-list {
+        color: #a0a6b2;
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+
+      .future-enhancements p {
+        margin: 16px 0;
+      }
+
+      .feature-list {
+        padding-left: 24px;
+        margin: 16px 0;
+      }
+
+      .feature-list li {
+        margin-bottom: 8px;
+      }
+
+      .future-enhancements .feature-note {
+        color: #808896;
+        font-size: 0.875rem;
+        font-style: italic;
+        margin-top: 24px;
+      }
     </style>
   </head>
   <body>
@@ -548,6 +608,35 @@
             >
           </p>
         </section>
+
+        <!-- ----------------------------------------------------------------------------- -->
+        <!-- ----------------------------------------------------------------------------- -->
+        <!-- ----------------------------------------------------------------------------- -->
+        <article class="case-study-section future-enhancements">
+          <h2>Future Enhancements</h2>
+
+          <h3>Time Entry Reconciliation &amp; Approval</h3>
+
+          <span class="status-pill status-proposed">Proposed</span>
+
+          <p>
+            A proposed workflow designed to improve payroll accuracy,
+            accountability, and transparency between employees and management.
+          </p>
+
+          <ul class="feature-list">
+            <li>Manager approval of submitted hours</li>
+            <li>Schedule reconciliation and discrepancy flagging</li>
+            <li>Employee acknowledgment of corrections</li>
+            <li>Auditable history of changes and approvals</li>
+            <li>Payroll readiness tracking</li>
+          </ul>
+
+          <p class="feature-note">
+            Pending stakeholder consultation and operational requirements
+            assessment.
+          </p>
+        </article>
       </main>
       <footer class="site-footer">
         <div class="container footer-inner">
